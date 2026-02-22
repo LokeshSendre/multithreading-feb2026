@@ -1,0 +1,21 @@
+package extendsthreadclass;
+
+public class DemoThreads extends Thread{
+    public DemoThreads(){
+        start();
+    }
+
+    @Override
+    public void run() {
+        try {
+            System.out.println("part 2- printing numbers in descending order from 10-1");
+            for (int j = 10; j >= 1; j--) {
+                System.out.println("j is : " + j);
+                Thread.sleep(1);
+            }
+        }
+        catch (Exception e) {
+            System.out.println("exception occured : " +e.getMessage()+ "---" + e.getClass());
+        }
+    }
+}
